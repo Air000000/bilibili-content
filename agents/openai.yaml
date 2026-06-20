@@ -1,0 +1,3 @@
+interface:
+  display_name: Bilibili Content
+  short_description: Extract subtitles and transcribe audio from Bilibili videos for structured summarization. Prefers official subtitles, falls back to authenticated audio download + Whisper transcription.
